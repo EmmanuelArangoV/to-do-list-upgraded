@@ -1,0 +1,50 @@
+export const es = {
+  header: {
+    eyebrow: 'Task Timer',
+    title: 'Gestiona tus tareas con foco',
+    subtitle: 'Crea, inicia y finaliza tareas mientras registras el tiempo invertido.',
+  },
+  form: {
+    placeholder: 'Escribe una tarea...',
+    create: 'Crear',
+  },
+  task: {
+    pending: 'Pendiente',
+    inprogress: 'En progreso',
+    done: 'Completada',
+    start: 'Iniciar',
+    finish: 'Finalizar',
+    edit: 'Editar',
+    save: 'Guardar',
+    cancel: 'Cancelar',
+    delete: 'Eliminar',
+    viewDetail: 'Ver detalles',
+    noEditInProgress: 'No se puede editar mientras está en progreso',
+    comments: (n: number) => n === 1 ? '1 comentario' : `${n} comentarios`,
+  },
+  empty: {
+    title: 'No hay tareas',
+    description: 'Crea una tarea para empezar.',
+  },
+  messages: {
+    onlyOne: 'Solo una tarea puede estar en progreso al mismo tiempo.',
+    noEditInProgress: 'No se puede editar el título mientras la tarea está en progreso.',
+  },
+  detail: {
+    back: '← Volver',
+    notFound: 'Tarea no encontrada.',
+    detailsLabel: 'Notas / Detalles',
+    detailsPlaceholder: 'Agrega más información sobre esta tarea...',
+    save: 'Guardar notas',
+    saved: 'Notas guardadas.',
+    timeSpent: 'Tiempo registrado',
+    startedAt: 'Fecha de inicio',
+    finishedAt: 'Fecha de fin',
+    commentsTitle: 'Comentarios',
+  },
+  comments: {
+    placeholder: 'Escribe un comentario...',
+    submit: 'Comentar',
+    empty: 'No hay comentarios aún. ¡Sé el primero en comentar!',
+  },
+}

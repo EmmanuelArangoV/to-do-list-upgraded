@@ -1,0 +1,50 @@
+export const en = {
+  header: {
+    eyebrow: 'Task Timer',
+    title: 'Manage your tasks with focus',
+    subtitle: 'Create, start and finish tasks while tracking time spent.',
+  },
+  form: {
+    placeholder: 'Write a task...',
+    create: 'Create',
+  },
+  task: {
+    pending: 'Pending',
+    inprogress: 'In Progress',
+    done: 'Done',
+    start: 'Start',
+    finish: 'Finish',
+    edit: 'Edit',
+    save: 'Save',
+    cancel: 'Cancel',
+    delete: 'Delete',
+    viewDetail: 'View details',
+    noEditInProgress: 'Cannot edit while task is in progress',
+    comments: (n: number) => n === 1 ? '1 comment' : `${n} comments`,
+  },
+  empty: {
+    title: 'No tasks yet',
+    description: 'Create a task to get started.',
+  },
+  messages: {
+    onlyOne: 'Only one task can be in progress at a time.',
+    noEditInProgress: 'Cannot edit the title while the task is in progress.',
+  },
+  detail: {
+    back: '← Back',
+    notFound: 'Task not found.',
+    detailsLabel: 'Notes / Details',
+    detailsPlaceholder: 'Add more information about this task...',
+    save: 'Save notes',
+    saved: 'Notes saved.',
+    timeSpent: 'Time spent',
+    startedAt: 'Start date',
+    finishedAt: 'End date',
+    commentsTitle: 'Comments',
+  },
+  comments: {
+    placeholder: 'Write a comment...',
+    submit: 'Comment',
+    empty: 'No comments yet. Be the first to comment!',
+  },
+}
