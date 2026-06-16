@@ -30,7 +30,7 @@ const CommentForm = ({ onAdd }: CommentFormProps) => {
         placeholder={t.comments.placeholder}
         disabled={loading}
       />
-      <button className="button button--primary" type="submit" disabled={loading || !content.trim()}>
+      <button className="btn btn--primary" type="submit" disabled={loading || !content.trim()}>
         {t.comments.submit}
       </button>
     </form>
